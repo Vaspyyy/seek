@@ -1,5 +1,5 @@
-github.com/Vaspyyy/prism v0.10.1 h1:K8x55IJolmnLcg/Yo8G7GjR9CMctwpWU4KrLDRapjIc=
-github.com/Vaspyyy/prism v0.10.1/go.mod h1:nZNJFGSetk95wkR7EquysOMMZtjvIBo1rVwHUr8J/vA=
+github.com/Vaspyyy/prism v1.1.0 h1:9Z0zBErW62ExePwIN8SLLYZG5/m/NJEpCJz/5I+pyx8=
+github.com/Vaspyyy/prism v1.1.0/go.mod h1:wcoKTuf18I6LZbfwsGR5PSuH2kY56GUlFxxy+Q2Zbjw=
 golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
 golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
 golang.org/x/term v0.48.0 h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=
